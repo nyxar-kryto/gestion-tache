@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - tasks_data:/var/www/app/storage
+
+volumes:
+  tasks_data:
